@@ -1,4 +1,4 @@
-/* index.js — simulates usage + downtime charts */
+
 (() => {
   const cities = ["Delhi","Mumbai","Bengaluru","Chennai","Kolkata"];
   const baseUsage = {Delhi:1200, Mumbai:1000, Bengaluru:700, Chennai:650, Kolkata:500};

@@ -1,4 +1,4 @@
-/* equalizer.js */
+
 (() => {
   function getParam(name){
     const url = new URL(window.location.href);

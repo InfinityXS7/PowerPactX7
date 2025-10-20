@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energy Equalizer — PowerPact</title>
+  <link rel="stylesheet" href="compare.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">⚡ PowerPact</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="compare.html">Compare Areas</a>
+      <a href="energy-equalizer.html" class="active">Energy Equalizer</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Energy Equalizer</h1>
+      <p>Real-time electricity distribution across city regions. Identify areas with surplus energy and those with deficiencies.</p>
+      <div class="input-box">
+        <input type="text" id="cityInput" placeholder="Enter your city (e.g., Delhi)" />
+        <button class="btn" onclick="loadCityData()">Show Data</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Energy Distribution Table -->
+  <section id="energy-table" class="section">
+    <h2>Energy Distribution Table</h2>
+    <table id="distribution-table">
+      <thead>
+        <tr>
+          <th>Region</th>
+          <th>Electricity Supplied (MW)</th>
+          <th>Electricity Needed (MW)</th>
+          <th>Deficiency (MW)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data will be populated here -->
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Preventive Measures -->
+  <section id="preventive-measures" class="section">
+    <h2>Preventive Measures to Reduce Wastage</h2>
+    <ul>
+      <li>Upgrade outdated infrastructure to reduce transmission losses.</li>
+      <li>Implement smart grids for better load management.</li>
+      <li>Encourage energy-efficient appliances among consumers.</li>
+      <li>Promote the use of renewable energy sources.</li>
+      <li>Conduct regular maintenance to prevent faults and outages.</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 PowerPact — Smarter Energy, Greener Future 🌿</p>
+  </footer>
+
+  <script src="energy-equalizer.js"></script>
+</body>
+</html>
+x

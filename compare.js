@@ -1,4 +1,4 @@
-/* compare.js */
+
 (() => {
   const CITY_PARTS = {
     "Delhi":["South Extension","Connaught Place","Rohini","Dwarka","Janakpuri","Karol Bagh","Lajpat Nagar","Saket"],
