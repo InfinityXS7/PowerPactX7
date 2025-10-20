@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PowerPact — Home</title>
+  <link rel="stylesheet" href="index.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="main-bg">  
+  <nav class="navbar">
+    <div class="brand">
+      <div class="logo">PP</div>
+      <div class="title">PowerPact</div>
+    </div>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="compare.html">Compare Areas</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="intro">
+        <h1>PowerPact — Energy Usage Equalizer</h1>
+        <p class="lead">Developed by ∞ InfinityX, this project has been built with a lot of effort and passion to visualise electricity usage & downtime across major Indian cities.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Real-time electricity usage — major Indian cities</h3>
+      <canvas id="usageChart" height="200"></canvas>
+      <div style="margin-top:12px">
+        <button id="btn-compare" class="button">Compare the usage</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Electricity Down Time in major cities (Weekly & Monthly)</h3>
+      <canvas id="downtimeChart" height="200"></canvas>
+      <p class="small">Shows weekly and monthly cut-time for Delhi, Mumbai, Bengaluru, Chennai & Kolkata.</p>
+    </section>
+
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>

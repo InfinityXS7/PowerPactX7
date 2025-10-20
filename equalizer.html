@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PowerPact — Equalizer</title>
+  <link rel="stylesheet" href="equalizer.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand"><div class="logo">PP</div><div class="title">PowerPact</div></div>
+    <div class="navlinks">
+      <a class="navbtn" href="index.html">Home</a>
+      <a class="navbtn" href="about.html">About Us</a>
+      <a class="navbtn" href="compare.html">Compare Areas</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="card">
+      <h3 id="cityTitle">Equalizer — City</h3>
+      <p class="small" id="citySubtitle">Analysis & suggestions for the selected city (simulated data).</p>
+      <label for="citySelect">Change city:</label>
+      <select id="citySelect"></select>
+    </div>
+
+    <div class="card">
+      <h3>Corresponding pairs (highest cut ↔ lowest cut) & usage</h3>
+      <div style="overflow:auto">
+        <table class="table" id="pairsTable">
+          <thead>
+            <tr>
+              <th>#</th><th>High cut area</th><th>High cut (min/day)</th><th>High usage (kW)</th>
+              <th>Low cut area</th><th>Low cut (min/day)</th><th>Low usage (kW)</th>
+              <th>% cut-transfer</th><th>Duration (mins)</th><th>% productivity increase / GDP impact</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Extra electricity needed to cover outages (kW)</h3>
+      <canvas id="extraChart" height="180"></canvas>
+    </div>
+
+    <div class="card" id="suggestionsBox">
+      <h3>Area-wise suggestions & preventive measures</h3>
+      <div id="suggestionsList"></div>
+    </div>
+
+  </main>
+
+  <script src="equalizer.js"></script>
+</body>
+</html>

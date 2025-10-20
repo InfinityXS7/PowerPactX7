@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PowerPact — Compare Areas</title>
+  <link rel="stylesheet" href="compare.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand"><div class="logo">PP</div><div class="title">PowerPact</div></div>
+    <div class="navlinks">
+      <a class="navbtn" href="index.html">Home</a>
+      <a class="navbtn" href="about.html">About Us</a>
+      <a class="navbtn" href="equalizer.html">Go for Equalizer</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="card">
+      <h3>Select a major Indian city</h3>
+      <select id="citySelect"></select>
+      <div class="small">Choose one city to see neighborhood usage & outage durations.</div>
+    </div>
+
+    <div class="card">
+      <h3>Neighborhood usage (kW)</h3>
+      <canvas id="partsChart" height="250"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>Daily outage / cut time (minutes)</h3>
+      <canvas id="cutsChart" height="250"></canvas>
+    </div>
+
+    <div style="margin-top:16px" class="card">
+      <button id="btn-go-eq" class="button">Go for Equalizer</button>
+    </div>
+
+    <div class="footer small" style="text-align:center;margin-top:40px;">∞ InfinityX</div>
+  </main>
+
+  <script src="compare.js"></script>
+</body>
+</html>
